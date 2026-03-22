@@ -1,0 +1,15 @@
+2026-01-14T15:58:09.358+0530	ERROR	utils/process_result.go:99	exit status 1
+2026-01-14T15:58:17.834+0530	DEBUG	utils/resty_client.go:35	The Request body:%!(EXTRA <nil>)
+2026-01-14T15:58:17.834+0530	DEBUG	utils/resty_client.go:36	The Request form data:%!(EXTRA url.Values=map[])
+2026-01-14T15:58:17.834+0530	DEBUG	utils/resty_client.go:37	The Request path params:%!(EXTRA map[string]string=map[])
+2026-01-14T15:58:17.834+0530	DEBUG	utils/resty_client.go:38	The Request query params:%!(EXTRA url.Values=map[account-type:[public]])
+2026-01-14T15:58:18.206+0530	DEBUG	utils/resty_client.go:54	The Response header:%!(EXTRA http.Header=map[Access-Control-Allow-Origin:[*] Cache-Control:[private] Content-Length:[239] Content-Type:[application/json] Date:[Wed, 14 Jan 2026 10:28:18 GMT] Set-Cookie:[HA_STICKY_def=MyWebServer803; path=/]])
+2026-01-14T15:58:18.206+0530	DEBUG	utils/resty_client.go:55	The Response body:%!(EXTRA string={"status": "OK", "data": {"username": "f2c7cbef-c914-48f6-b7fb-fc1358858598", "password": "******", "role_arn": "arn:aws:iam::984716778253:role/DEVELOPER", "profile": "nuke_profile", "duration": "43200"}})
+2026-01-14T15:58:18.224+0530	ERROR	utils/process_result.go:99	exit status 1
+2026-01-14T15:58:59.329+0530	DEBUG	utils/resty_client.go:35	The Request body:%!(EXTRA <nil>)
+2026-01-14T15:58:59.330+0530	DEBUG	utils/resty_client.go:36	The Request form data:%!(EXTRA url.Values=map[])
+2026-01-14T15:58:59.330+0530	DEBUG	utils/resty_client.go:37	The Request path params:%!(EXTRA map[string]string=map[])
+2026-01-14T15:58:59.330+0530	DEBUG	utils/resty_client.go:38	The Request query params:%!(EXTRA url.Values=map[account-type:[public]])
+2026-01-14T15:58:59.651+0530	DEBUG	utils/resty_client.go:54	The Response header:%!(EXTRA http.Header=map[Access-Control-Allow-Origin:[*] Cache-Control:[private] Content-Length:[239] Content-Type:[application/json] Date:[Wed, 14 Jan 2026 10:28:59 GMT] Set-Cookie:[HA_STICKY_def=MyWebServer803; path=/]])
+2026-01-14T15:58:59.651+0530	DEBUG	utils/resty_client.go:55	The Response body:%!(EXTRA string={"status": "OK", "data": {"username": "f2c7cbef-c914-48f6-b7fb-fc1358858598", "password": "******", "role_arn": "arn:aws:iam::984716778253:role/DEVELOPER", "profile": "nuke_profile", "duration": "43200"}})
+2026-01-14T15:58:59.668+0530	ERROR	utils/process_result.go:99	exit status 1
